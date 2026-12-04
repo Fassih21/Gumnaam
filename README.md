@@ -129,9 +129,5 @@ supabase/migrations/          # SQL schema, RLS policies, triggers
 - If `.env` is ever accidentally committed and pushed, rotate every key in it
   immediately from the Supabase dashboard, even after removing it from history.
 
-## Roadmap
 
-- Push Notifications 
-- Nested Comments
-- Block System
 
